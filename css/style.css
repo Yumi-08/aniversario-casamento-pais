@@ -1,0 +1,11 @@
+* {
+    margin: 10;
+    padding: 0;
+    box-sizing: border-box;
+    background-color:rgb(2, 44, 102);  
+    text-align: center;
+}
+h1{
+    background-color:rgb(174, 188, 240);
+    padding: 1.5rem;
+}
